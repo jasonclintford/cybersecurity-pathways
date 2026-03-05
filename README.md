@@ -1,6 +1,6 @@
 # Cybersecurity Pathways (Static Site)
 
-Cyberpunk-themed beginner cybersecurity pathways website with a practical 6-12 month roadmap, domain deep dives, certification guidance, and skill/lab execution plans.
+Cyberpunk-themed beginner cybersecurity pathways website with a practical 6-12 month roadmap, domain deep dives, certification guidance, and skill/lab execution plans. Live URL: https://jasonclintford.github.io/cybersecurity-pathways/
 
 ## Pages
 
